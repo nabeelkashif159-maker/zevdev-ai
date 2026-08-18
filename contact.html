@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | ZEVDEV</title>
+<meta name="description" content="Start a project with ZEVDEV. Email officialzevdev@gmail.com, call +92 313 4403301, or send a message directly.">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700,600&f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .map-frame{ display:flex; align-items:center; justify-content:center; flex-direction:column; gap:18px; text-align:center; padding:40px; }
+  .map-frame img{ width:52px; height:52px; opacity:.9; }
+  .map-frame .mono-tag{ letter-spacing:.1em; }
+  .status-dot{ width:8px; height:8px; border-radius:50%; background:#1db954; display:inline-block; margin-right:8px; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a href="index.html" class="nav-brand"><img src="assets/logo.svg" alt="ZEVDEV logo">ZEVDEV</a>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="nav-cta">
+    <a href="contact.html" class="btn btn-primary">Start a Project</a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-panel">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<main>
+
+  <section class="page-hero">
+    <div class="wrap reveal">
+      <div class="eyebrow">Contact</div>
+      <h1 class="display-1" style="margin-top:20px; font-size:clamp(40px,7vw,96px);">Let's build<br>something dominant.</h1>
+      <p class="lede" style="margin-top:24px;">Tell us about your business and what's not working. We'll reply personally, not with an auto-responder.</p>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT GRID ================= -->
+  <section class="section-pad hairline">
+    <div class="wrap">
+      <div class="contact-grid">
+
+        <div class="reveal">
+          <div class="eyebrow" style="margin-bottom:28px;">Send a Message</div>
+          <form id="contact-form" action="https://formsubmit.co/ajax/officialzevdev@gmail.com" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="New project inquiry from the ZEVDEV website">
+            <input type="hidden" name="_template" value="box">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <div class="field">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+            </div>
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+            </div>
+            <div class="field">
+              <label for="service">Service You're Interested In</label>
+              <select id="service" name="service">
+                <option>AI Automation</option>
+                <option>Meta Ads Marketing</option>
+                <option>Google Ads</option>
+                <option>SEO</option>
+                <option>Web &amp; App Development</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" placeholder="What are you trying to build or fix?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-note">This form sends directly to our inbox, with no bots and no auto-replies. You can also email us below.</p>
+            <p class="form-status" role="status"></p>
+          </form>
+        </div>
+
+        <div class="reveal">
+          <div class="eyebrow" style="margin-bottom:28px;">Direct Contact</div>
+          <div class="contact-info-list">
+            <div class="contact-info-row">
+              <span>Email</span>
+              <a href="mailto:officialzevdev@gmail.com">officialzevdev@gmail.com</a>
+            </div>
+            <div class="contact-info-row">
+              <span>Phone</span>
+              <a href="tel:+923134403301">+92 313 4403301</a>
+            </div>
+            <div class="contact-info-row">
+              <span>Instagram</span>
+              <a href="https://www.instagram.com/zevdevofficial/" target="_blank" rel="noopener">@zevdevofficial</a>
+            </div>
+            <div class="contact-info-row">
+              <span>Response Time</span>
+              <span><span class="status-dot"></span>Within 24 hours</span>
+            </div>
+          </div>
+
+          <div class="map-frame" style="margin-top:36px;">
+            <img src="assets/logo.svg" alt="ZEVDEV">
+            <div>
+              <div class="display-4">Currently accepting new projects</div>
+              <p class="mono-tag" style="margin-top:8px;">BUILD. SCALE. DOMINATE.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer hairline">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="footer-brand"><img src="assets/logo.svg" alt="ZEVDEV logo">ZEVDEV</a>
+        <p class="footer-tag">BUILD. SCALE. DOMINATE.<br>An AI-native digital agency for founders who refuse to move slow.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#ai-automation">AI Automation</a></li>
+          <li><a href="services.html#meta-ads">Meta Ads</a></li>
+          <li><a href="services.html#google-ads">Google Ads</a></li>
+          <li><a href="services.html#seo">SEO</a></li>
+          <li><a href="services.html#web-app">Web &amp; App Dev</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:officialzevdev@gmail.com">officialzevdev@gmail.com</a></li>
+          <li><a href="tel:+923134403301">+92 313 4403301</a></li>
+          <li><a href="https://www.instagram.com/zevdevofficial/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ZEVDEV. All rights reserved.</span>
+      <span>Design &amp; Engineering by ZEVDEV</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
